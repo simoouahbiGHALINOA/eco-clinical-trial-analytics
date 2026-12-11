@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-clinical-trial-analytics",
+  "iv": "16ELRhDgvyJxkKxM",
+  "authTag": "DsVpE71SsuM19tIGKun_8Q",
+  "ciphertext": "FunFNdfmbDTvOxWc-6SOZB6-GIErINhRTow_Oolp1Bvb9ezWrttAPo9rVmGrkz8HkOE27oNUrbrImT0FHnqUhQmeRai4TdgD5q1Ybwqnovuf41CfWzbm017vYpkb81MNzY6lduZEKtY7HueZDzXwL2AxShROyBjpBG_r8FLXsvTAz7nmxyAqjJFKXwcSaXYQmRoCGrxjYZTpVwMSqSRCWiAgMdNzt3Xw8MQutP041FOWTSJQ6HKHc3MdfAydbCTj_RCIej0PJOevcckZCurVVotDvO7OTlYvpOp1tQWaHPRet2zeS_HfN3dE1TmclYgfEm7tCHlt2pZVpQgPbXPqeVQTNnYaMuZi2PkkMvLxjWuQTDfJGxFdtpAmd3JEYdiHW6r-M3OO4VVISphS-L9EmDM6AGyOhFgb2SEkVBGGUGirTOlqMu6RuUeTBoZcfmOXzy6Mn74CL4yifK9zyYAPMvkFWddpMhAGtaHyKhH8R1EzzGixVCIRREmKF9v6CeN7Ys13HCjQJygqKUqzjyOjSx1TuwzM-nfybEKs-p1-wFHS6TRJlaZaV3kF-cOok-NRQm-_Q42RZylVJ5DuYdUIUqNUvMKpVvUVSKE8DG4ITHgb-7otTOtz3IUzE259K6bIWPFSeaDwEMWFMl_45ydmfSHbe7TdqMFFq6XcAm90uXyqOqThW6tEAA8im11HhFOz3jcUfMh72JAcuMjQT80Oy6mlOsdvF9WZ2EMM7J2UJVyrHQ2_-dSGRGMnCJe-UNX2XtvSpUPJMw7GgA",
+  "encryptedAt": "2026-12-11T05:30:18.435Z"
+}
